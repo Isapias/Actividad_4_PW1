@@ -1,0 +1,248 @@
+* {
+    padding: 0;
+    margin: 0;
+    box-sizing: border-box;
+    font-family: 'Inter', system-ui, -apple-system, sans-serif;
+}
+
+html {
+    font-size: 62.5%;
+}
+
+body {
+    background: linear-gradient(135deg, #fff7ed 0%, #ffedd5 100%);
+    color: #0c1735;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    min-height: 100vh;
+    padding: 4rem 2rem;
+}
+
+.formulario-container {
+    background-color: #ffffff;
+    padding: 4rem;
+    border-radius: 0;
+    box-shadow: 0 0.8rem 3rem rgba(251, 146, 60, 0.15);
+    border-left: 0.5rem solid #fb923c;
+    width: 100%;
+    max-width: 55rem;
+}
+
+.formulario-container h1 {
+    font-size: 2.8rem;
+    font-weight: 700;
+    text-align: left;
+    color: #0c1735;
+    margin-bottom: 0.5rem;
+    letter-spacing: -0.05rem;
+}
+
+.formulario-container > p {
+    font-size: 1.3rem;
+    color: #666666;
+    margin-bottom: 2.5rem;
+}
+
+.form-group {
+    margin-bottom: 2.2rem;
+    display: flex;
+    flex-direction: column;
+    gap: 0.7rem;
+}
+
+label {
+    font-size: 1.3rem;
+    font-weight: 600;
+    color: #0c1735;
+    text-transform: capitalize;
+}
+
+.required {
+    color: #fb923c;
+}
+
+input[type="text"],
+input[type="email"],
+input[type="password"],
+input[type="number"],
+input[type="tel"],
+textarea,
+select {
+    padding: 1.2rem;
+    font-size: 1.4rem;
+    border: 0.2rem solid #e5e7eb;
+    border-radius: 0;
+    background-color: #f9fafb;
+    color: #0c1735;
+    font-family: 'Inter', system-ui, -apple-system, sans-serif;
+    transition: all 0.3s ease;
+}
+
+input[type="text"]::placeholder,
+input[type="email"]::placeholder,
+input[type="password"]::placeholder,
+input[type="number"]::placeholder,
+input[type="tel"]::placeholder,
+textarea::placeholder {
+    color: #999999;
+}
+
+input[type="text"]:focus,
+input[type="email"]:focus,
+input[type="password"]:focus,
+input[type="number"]:focus,
+input[type="tel"]:focus,
+textarea:focus,
+select:focus {
+    outline: none;
+    border-color: #fb923c;
+    background-color: #ffffff;
+    box-shadow: 0 0 0 0.4rem rgba(251, 146, 60, 0.1);
+}
+
+textarea {
+    resize: vertical;
+    min-height: 12rem;
+    font-size: 1.4rem;
+}
+
+.form-row {
+    display: grid;
+    grid-template-columns: 1fr 1fr;
+    gap: 1.5rem;
+}
+
+.form-row.full {
+    grid-template-columns: 1fr;
+}
+
+.radio-group,
+.checkbox-group {
+    display: flex;
+    gap: 2.5rem;
+    flex-wrap: wrap;
+    margin-top: 0.8rem;
+}
+
+.radio-item,
+.checkbox-item {
+    display: flex;
+    align-items: center;
+    gap: 0.8rem;
+}
+
+input[type="radio"],
+input[type="checkbox"] {
+    width: 2rem;
+    height: 2rem;
+    cursor: pointer;
+    accent-color: #fb923c;
+    border: 0.2rem solid #e5e7eb;
+}
+
+.radio-item label,
+.checkbox-item label {
+    margin: 0;
+    cursor: pointer;
+    font-weight: 500;
+    font-size: 1.3rem;
+    color: #0c1735;
+}
+
+.form-button {
+    display: flex;
+    gap: 1.5rem;
+    justify-content: flex-end;
+    margin-top: 3rem;
+    padding-top: 2rem;
+    border-top: 0.1rem solid #e5e7eb;
+}
+
+button {
+    font-size: 1.5rem;
+    font-weight: 600;
+    padding: 1.2rem 3rem;
+    border: none;
+    border-radius: 0;
+    cursor: pointer;
+    transition: all 0.3s ease;
+    text-transform: uppercase;
+    letter-spacing: 0.05rem;
+}
+
+.btn-submit {
+    background-color: #fb923c;
+    color: #ffffff;
+}
+
+.btn-submit:hover {
+    background-color: #f97316;
+    box-shadow: 0 0.6rem 2rem rgba(249, 115, 22, 0.3);
+    transform: translateY(-0.2rem);
+}
+
+.btn-submit:active {
+    transform: translateY(0);
+}
+
+.btn-reset {
+    background-color: #f3f4f6;
+    color: #0c1735;
+    border: 0.2rem solid #e5e7eb;
+}
+
+.btn-reset:hover {
+    background-color: #e5e7eb;
+    border-color: #d1d5db;
+}
+
+.error-message {
+    color: #dc2626;
+    font-size: 1.2rem;
+    margin-top: 0.4rem;
+    display: none;
+}
+
+.error-message.show {
+    display: block;
+}
+
+.success-message {
+    color: #16a34a;
+    font-size: 1.2rem;
+    margin-top: 0.4rem;
+    display: none;
+}
+
+.success-message.show {
+    display: block;
+}
+
+input.is-invalid,
+textarea.is-invalid {
+    border-color: #dc2626 !important;
+    background-color: #fef2f2 !important;
+}
+
+@media (max-width: 640px) {
+    .formulario-container {
+        padding: 2rem;
+    }
+
+    .formulario-container h1 {
+        font-size: 2rem;
+    }
+
+    .form-row {
+        grid-template-columns: 1fr;
+    }
+
+    .form-button {
+        flex-direction: column-reverse;
+    }
+
+    button {
+        width: 100%;
+    }
+}
